@@ -1,6 +1,4 @@
-# SOEN 363 - Phase 2 Report
-
-### Team
+## Team
 
 | Name | ID | Email |
 | --- | --- | --- |
